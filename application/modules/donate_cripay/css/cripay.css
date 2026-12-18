@@ -1,0 +1,19 @@
+/* Cripay module: the player and admin pages. */
+.cripay-table { table-layout: fixed; width: 100%; }
+.cripay-table td, .cripay-table th { vertical-align: middle; overflow-wrap: anywhere; }
+.cripay-col-action { width: 11rem; }
+.cripay-col-id { width: 5rem; }
+.cripay-col-status { width: 7rem; }
+.cripay-form { margin: 0; }
+.cripay-pay { width: 100%; white-space: nowrap; }
+.cripay-heading { margin-top: 1.5rem; }
+.cripay-admin label { display: block; font-weight: 600; margin-top: .75rem; }
+.cripay-admin .form-text { display: block; opacity: .8; }
+.cripay-admin textarea { min-height: 7rem; font-family: monospace; }
+.cripay-code { overflow-wrap: anywhere; }
+@media (max-width: 576px) {
+	.cripay-col-action { width: 8.5rem; }
+	.cripay-col-id { width: 3.5rem; }
+	.cripay-col-status { width: 5.5rem; }
+	.cripay-pay { white-space: normal; }
+}

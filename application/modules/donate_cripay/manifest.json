@@ -1,0 +1,51 @@
+{
+	"name": "Cripay",
+	"description": "Crypto payments with Cripay for donation points or vote points",
+	"version": "1.0.0",
+	"date": "2026-12-18",
+	"author": {
+		"name": "Cripay",
+		"website": "https:\/\/cripay.app"
+	},
+
+	"admin": [
+		{
+			"text": "Store",
+			"icon": "share",
+			"links": [
+				{
+					"text": "Cripay",
+					"icon": "list",
+					"controller": "admin",
+					"requirePermission": "viewAdmin"
+				}
+			]
+		}
+	],
+
+	"permissions": {
+		"view": {"default": true, "description": "Pay with crypto on the Cripay page."},
+		"viewAdmin": {"default": false, "description": "Change the Cripay settings and see its orders."}
+	},
+
+	"roles": {
+		"view": {
+			"description": "Pay with crypto on the Cripay page.",
+
+			"permissions": {
+				"view": true
+			}
+		},
+
+		"administrate": {
+			"description": "Change the Cripay settings and see its orders.",
+			"dangerLevel": 2,
+
+			"permissions": {
+				"viewAdmin": true
+			}
+		}
+	},
+
+	"enabled": true
+}
