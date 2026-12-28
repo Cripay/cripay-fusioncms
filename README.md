@@ -1,6 +1,6 @@
 # Cripay for FusionCMS
 
-Accept USDT, USDC and BTC for World of Warcraft private and emulated servers running the FusionCMS website. This is a FusionCMS module (`donate_cripay`) that sells donation points (DP) packages paid in crypto: the player picks a package, pays in crypto on Cripay's checkout, and the donation points are added to the account once, after the payment is confirmed by Cripay's signed webhook. A repeated webhook never adds them twice. Payments go straight to the server owner's own wallet.
+Crypto payment gateway for FusionCMS. Accept USDT, USDC and Bitcoin payments for World of Warcraft private and emulated servers running the FusionCMS website. This is a FusionCMS module (`donate_cripay`) that sells donation points (DP) packages paid in crypto: the player picks a package, pays in crypto on Cripay's checkout, and the donation points are added to the account once, after the payment is confirmed by Cripay's signed webhook. A repeated webhook never adds them twice. Payments go straight to the server owner's own wallet.
 
 - Product page: https://cripay.app/for/fusioncms
 - Setup guide: https://docs.cripay.app/docs/plugins/fusioncms
